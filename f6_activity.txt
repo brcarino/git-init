@@ -1,0 +1,3 @@
+Version Control in GitHub helps collaborators share their work digitally without any physical means. Here, it keeps track of their projects using repositories which servers as folders for their work/ output. 
+With the usage of version control, collaborators can make changes or revisions in which they can control and take charge of how changes in their projects can apply towards their main content. 
+They can either create new branches inside their file and choose whether this should be merged or not towards your main file. 
